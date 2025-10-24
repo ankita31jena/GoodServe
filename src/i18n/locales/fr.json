@@ -1,0 +1,51 @@
+{
+  "common": {
+    "welcome": "Bienvenue",
+    "logout": "Se Déconnecter",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "loading": "Chargement...",
+    "search": "Rechercher"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "dashboard": "Tableau de Bord",
+    "profile": "Profil",
+    "notifications": "Notifications",
+    "settings": "Paramètres"
+  },
+  "auth": {
+    "login": "Se Connecter",
+    "signup": "S'inscrire",
+    "email": "Email",
+    "password": "Mot de Passe",
+    "forgotPassword": "Mot de Passe Oublié?"
+  },
+  "restaurant": {
+    "createDonation": "Créer un Don",
+    "donations": "Dons",
+    "templates": "Modèles",
+    "analytics": "Analytique"
+  },
+  "ngo": {
+    "browse": "Parcourir les Dons",
+    "requests": "Mes Demandes",
+    "map": "Vue Carte"
+  },
+  "gamification": {
+    "points": "Points",
+    "level": "Niveau",
+    "badges": "Badges",
+    "leaderboard": "Classement",
+    "earnedBadges": "Badges Gagnés",
+    "availableBadges": "Badges Disponibles"
+  },
+  "settings": {
+    "language": "Langue",
+    "notifications": "Notifications",
+    "privacy": "Confidentialité",
+    "account": "Compte"
+  }
+}

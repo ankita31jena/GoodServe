@@ -1,0 +1,51 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "logout": "Log Out",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "search": "Search"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "notifications": "Notifications",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?"
+  },
+  "restaurant": {
+    "createDonation": "Create Donation",
+    "donations": "Donations",
+    "templates": "Templates",
+    "analytics": "Analytics"
+  },
+  "ngo": {
+    "browse": "Browse Donations",
+    "requests": "My Requests",
+    "map": "Map View"
+  },
+  "gamification": {
+    "points": "Points",
+    "level": "Level",
+    "badges": "Badges",
+    "leaderboard": "Leaderboard",
+    "earnedBadges": "Earned Badges",
+    "availableBadges": "Available Badges"
+  },
+  "settings": {
+    "language": "Language",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "account": "Account"
+  }
+}
